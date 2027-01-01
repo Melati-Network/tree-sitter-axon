@@ -1,0 +1,19 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "axon",
+      "camelcase": "Axon",
+      "scope": "source.axon",
+      "file-types": ["ax"],
+      "injection-regex": "^axon$",
+      "highlights": "queries/highlights.scm"
+    }
+  ],
+  "metadata": {
+    "version": "2.0.1",
+    "license": "MIT",
+    "description": "Tree-sitter grammar for the AXON v2.0 programming language (.ax)",
+    "repository": "https://github.com/Melati-Network/tree-sitter-axon"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "tree-sitter-axon",
-  "version": "1.1.0",
+  "version": "2.0.1",
   "description": "Tree-sitter grammar and highlight queries for the AXON programming language (.ax).",
   "license": "MIT",
   "main": "grammar.js",
